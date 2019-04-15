@@ -10,14 +10,7 @@ import java.util.List;
 public interface UserMapper extends Serializable {
 
     @Select("SELECT * FROM user WHERE name = #{name}")
-    User findByName(@Param("name") String name);
-
-    @Results({
-            @Result(property = "name", column = "name"),
-            @Result(property = "age", column = "age")
-    })
-    @Select("SELECT name, age FROM user")
-    List<User> findAll();
+    List<User> findByName(@Param("name") String name);
 
     @Insert("INSERT INTO user(name) VALUES(#{name})")
     int insert(@Param("name") String namee);
