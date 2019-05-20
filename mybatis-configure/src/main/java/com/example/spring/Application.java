@@ -11,6 +11,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 
+/***
+ * 使用EnableConfigurationProperties引入MyConfig
+ * MyComponent已使用@Component注册为组件，直接用@Autowired引入即可
+ */
 @SpringBootApplication
 @MapperScan(basePackages = "com.example.spring.mapper")
 @EnableConfigurationProperties(MyConfig.class)
