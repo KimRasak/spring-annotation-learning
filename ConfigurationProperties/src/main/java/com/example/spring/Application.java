@@ -7,6 +7,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.ConfigurableApplicationContext;
 
+import java.lang.reflect.InvocationHandler;
+import java.lang.reflect.Proxy;
+
 /***
  * 使用EnableConfigurationProperties引入MyConfig
  * MyComponent已使用@Component注册为组件，直接用@Autowired引入即可
@@ -16,8 +19,8 @@ import org.springframework.context.ConfigurableApplicationContext;
 public class Application {
 
 	public static void main(String[] args) {
-		ConfigurableApplicationContext context = SpringApplication.run(Application.class, args);
-		testStudentBean(context);
+		 ConfigurableApplicationContext context = SpringApplication.run(Application.class, args);
+		 testStudentBean(context);
 	}
 
 	private static void testStudentBean(ApplicationContext context) {
