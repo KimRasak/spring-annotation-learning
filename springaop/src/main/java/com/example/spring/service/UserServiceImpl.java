@@ -1,6 +1,6 @@
 package com.example.spring.service;
 
-import com.example.spring.annotation.ChangeValue;
+import com.example.spring.annotation.PrintMessage;
 import com.example.spring.entity.User;
 import com.example.spring.entity.UserExample;
 import com.example.spring.mapper.UserMapper;
@@ -10,11 +10,12 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 
 @Service
-public class MyService {
+public class UserServiceImpl implements UserService {
     @Autowired
     UserMapper userMapper;
 
-    @ChangeValue
+    @Override
+    @PrintMessage
     public List<User> queryAllUser(String str) {
         UserExample userExample = new UserExample();
         userExample.createCriteria().andUserIdEqualTo(1);
