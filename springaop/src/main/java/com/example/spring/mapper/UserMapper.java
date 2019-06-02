@@ -1,5 +1,6 @@
 package com.example.spring.mapper;
 
+import com.example.spring.annotation.PrintMessage;
 import com.example.spring.entity.User;
 import com.example.spring.entity.UserExample;
 import java.util.List;
@@ -52,6 +53,7 @@ public interface UserMapper {
      *
      * @mbg.generated Tue May 28 22:33:57 CST 2019
      */
+    @PrintMessage
     List<User> selectByExample(UserExample example);
 
     /**
